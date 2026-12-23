@@ -1,19 +1,15 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "type": "bugfix",
-  "description": "OTA update fixed",
+  "description": "Zerotier update fixed.",
   "assets": {
     "linux-arm": {
-      "downloadUrl": "https://github.com/crosswirelabs/Ubiqon-Releases/releases/download/v1.0.15/Ubiqon-1.0.15-linux-arm.tar.gz",
-      "sha256": "7143016ed56e182c632fd11406a670385f18370e1d8cda1c4ae812ab3cc58e78"
-    },
-    "linux-x64": {
-      "downloadUrl": "https://github.com/crosswirelabs/Ubiqon-Releases/releases/download/v1.0.15/Ubiqon-1.0.15-linux-x64.tar.gz",
-      "sha256": "a1a7c924403c7d131f710f8062f611cf0f7aa9630186f9b2dbd4ce757946ca27"
+      "downloadUrl": "https://github.com/crosswirelabs/Ubiqon-Releases/releases/download/v1.0.16/Ubiqon-1.0.16-linux-arm.tar.gz",
+      "sha256": "0e48ead772f36a02df1e8d7bc64db84f091b828cfedcd21d3b7ffd890036c729"
     }
   },
   "minimumVersion": "1.0",
   "restartRequired": true,
-  "targetMachineId": "F0999CE0FA8E48355355A70B7DA45B801A7E4069968F8D82F9F1A65FC7B5FF02",
-  "releasedAt": "2026-10-05T07:58:46.7321707Z"
+  "targetMachineId": "92310A3B0950CC81010A6C95C58D96E432DBE8344ECA9971A4466E1EC3C2D191",
+  "releasedAt": "2026-12-23T18:17:07.7112085Z"
 }
